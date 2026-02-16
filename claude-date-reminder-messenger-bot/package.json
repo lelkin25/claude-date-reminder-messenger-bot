@@ -1,0 +1,21 @@
+{
+  "name": "date-reminder-messenger-bot",
+  "version": "1.0.0",
+  "description": "Daily cron job that sends Facebook Messenger reminders for birthdays, anniversaries, and special dates",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": ["messenger", "cron", "reminders", "birthdays"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "node-cron": "^3.0.3",
+    "axios": "^1.6.5",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}

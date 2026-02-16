@@ -1,0 +1,36 @@
+{
+  "dates": [
+    {
+      "id": "1",
+      "date": "03-15",
+      "name": "Mom's Birthday",
+      "eventType": "birthday",
+      "recipientId": "YOUR_RECIPIENT_ID_HERE",
+      "messageTemplate": "🎉 Don't forget - it's {name} today! 🎂"
+    },
+    {
+      "id": "2",
+      "date": "06-20",
+      "name": "Anniversary",
+      "eventType": "anniversary",
+      "recipientId": "YOUR_GROUP_ID_HERE",
+      "messageTemplate": "💕 Happy {name}! It's been another amazing year. 💕"
+    },
+    {
+      "id": "3",
+      "date": "12-25",
+      "name": "Christmas",
+      "eventType": "holiday",
+      "recipientId": "YOUR_RECIPIENT_ID_HERE",
+      "messageTemplate": "🎄 {name} is here! Hope you have a wonderful day! 🎁"
+    },
+    {
+      "id": "4",
+      "date": "02-14",
+      "name": "Valentine's Day",
+      "eventType": "holiday",
+      "recipientId": "YOUR_RECIPIENT_ID_HERE",
+      "messageTemplate": "❤️ Happy {name}! ❤️"
+    }
+  ]
+}
